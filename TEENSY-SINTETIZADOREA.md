@@ -6,7 +6,7 @@ Esan bezala, gure helburua instrumentu honen bidez musika egitea da,lehenego bot
 # Eskaera
 
 
-#PROIEKTUAREN ZATIAK
+# PROIEKTUAREN ZATIAK
 <p align="center">eskemaren parteak
 
 <p align="center">
