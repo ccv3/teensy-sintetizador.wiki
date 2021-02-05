@@ -19,23 +19,62 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
 ## TEENSY 3.2
 F
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
 
-## MUX
 
+## MUX-A
+F
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
 
 
 ## 9 POTENTZIOMETRO-AK
+F
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
 
 
 ## 8 POTENTZIOMETRO-AK
+F
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
 
 
 ## SLIE POTS-AK
+F
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
 
 
 ## BOTOIAK
+F
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
 
 
+## BOLUMENA
+F
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
+
+
+## SWITCH-A
+F
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
