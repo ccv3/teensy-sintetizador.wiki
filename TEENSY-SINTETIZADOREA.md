@@ -50,7 +50,6 @@ Potentziometroak ordenean konektatuta daude, hau da, 1 potentziometroa mux-aren 
 
 
 ## 9 POTENTZIOMETRO-AK
-9 potentziometroak mux-aren lehenengo bederatzi pinetara doaz ordenean, C0-tik C8-ra. Gure kasuankonektore bidez egin ditugu konexioak.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/IMG_20210205_101805.jpg">
@@ -121,7 +120,8 @@ F
 </p>
 
 ## 9 POTENTZIOMETROAK
-F
+9 potentziometroak mux-aren lehenengo bederatzi pinetara doaz ordenean, C0-tik C8-ra. Gure kasuankonektore bidez egin ditugu konexioak.
+
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/9%20pot%20eskema.PNG">
