@@ -1,5 +1,5 @@
 # SARRERA
-> Gure proiektua Teensy Sintetizadore bat sortzea datza. Honetarako arduino programatik abiatu gara eta eskema elektrikoa atera hondoren  potentziometro, slide pots eta botoien bidez musika sortzea ditzateke helburua.
+Gure proiektua Teensy Sintetizadore bat sortzea datza. Honetarako arduino programatik abiatu gara eta eskema elektrikoa atera hondoren  potentziometro, slide pots eta botoien bidez musika sortzea ditzateke helburua.
 
 Esan bezala, gure helburua instrumentu honen bidez musika egitea da,lehenego botoien bidez soinu bat sortzen dugu eta  potenciometro bakoitzarekin bidalitako uhinaren modikazio bat egitea lortzen dugu.
 
@@ -174,5 +174,40 @@ F
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/bolumena%20pcb.PNG">
 </p>
+
+## MUNTAKETA
+
+Gure Teensy Sintetizadorearen karkaxa egiteko erabili dugun materiala 8mm-ko metakrilatoa izan da. Metakrilatoa erabili dugu gehien bat gardena delako, horrela barruko plakak eta konexioak ikusi dezakegu.
+Karkaxaren oina, 26,1cm x 19,2cm x 0,8cm-koa da. 
+
+<p align="center">
+  <img width="460" height="300" src="">
+</p>
+
+Horren gainean, laukizuzen bat sortzen, alboko paretak ipini genitun. Alboko paretak egiteko 3 pieza diseinatu genitun.
+
+<p align="center">Pieza Frontala
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
+</p>
+
+Pieza honen dimentsioak 26,1cm x 3cm x 0,8cm-koak dira
+
+<p align="center">Alboko Pieza
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
+</p>
+
+Pieza honen dimentsioak 17,6cm x 3cm x 6,3 0,8cm-koak dira
+
+<p align="center">Atzeko Pieza
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
+</p>
+
+Pieza honen dimentsioak 26,1cm x 6,3cm x 0,8cm-koak dira
 
 
