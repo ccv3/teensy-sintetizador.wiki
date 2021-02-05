@@ -20,6 +20,13 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
 
 ## TEENSY 3.2
 Teensy-a proiektuko elementu garrantzitsuena da, honek gure proiektuaren funtzionamendu guztiak ahalbidetzen ditu. Honi, egin beharreko funtzioa, arduino programaren bidez barneratzen zaio eta honela gure proiektuak behar bezala funtzionatzea lortzen dugu.
+Hauek dira konexioak:
+   -Botoiak: Botoien seinalea pinetara konektaturik dago; 0,1,2,8,16,17,20,21
+   -Led-ak: Botoien led-ak lau pin dituzte, gorria 3. pinera doa, berdea 5.pina da eta berdea 4.pinera doa.
+   -Bolumena: Bolumenaren potentziometroa 15. pinera konektaturik dago.
+   -Slide potentziometroak: Hauek 29,30,31 eta A12-ra konektaturik doaz, hauek piztu eta itzali ahal izateko switch bat izango dugu 32. pinera 
+    konektatuta eta hau piztuta egotean led bat piztuko litrzateke.
+
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/TEENSY.png">
@@ -27,7 +34,7 @@ Teensy-a proiektuko elementu garrantzitsuena da, honek gure proiektuaren funtzio
 
 
 ## MUX-A
-F
+MUX plakaren bidez potentziometro kantitatea handitzen dugu, honek 16 sarrera ditu eta irteeran 
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/MUX.png">
