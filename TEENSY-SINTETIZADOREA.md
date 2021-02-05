@@ -51,7 +51,12 @@ Hauek dira konexioak:
 
 
 ## 9 POTENTZIOMETRO-AK
-
+* 1 eta 4 potentziometroak soinuaren zortzikoa aldatzen du, tonua grabeagoa edo agudoagoa jarriz.
+* 2, 5 eta 8 potentziometroak uhinaren forma aldatzen du, soinuan aldaketa hori asko igorriz.
+* 3 potentziometroak.......
+* 6 potentziometroak.......
+* 7 potentziometroak uhinaren frekuentzia aldatzen du.
+* 9 potentziometroak.......
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/IMG_20210205_101805.jpg">
 </p>
