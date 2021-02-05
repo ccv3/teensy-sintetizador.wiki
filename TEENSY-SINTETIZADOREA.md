@@ -78,3 +78,19 @@ F
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
 </p>
+
+
+# FUNTZIONAMENDUA
+
+
+
+# SOFTWAREA
+
+
+## Teensy 3.2-aren Arduino Programa
+
+
+## Teensy Audio Library
+
+
+
