@@ -96,15 +96,21 @@ F
 # ESKEMA ELEKTRIKOAK ETA PBB-AK
 F
 
-## 8 POTENTZIO
+## ESKEMA OSOA
+F
 
-##
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+</p>
 
-##
+## 9 POTENTZIOMETROAK
 
-##
+## 8 POTENTZIOMETROAK
 
-##
+## SLIDE POTS-AK
+
+## BOLUMENA
+
 
 
 
