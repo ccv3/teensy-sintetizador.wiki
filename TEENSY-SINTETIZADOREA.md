@@ -91,7 +91,7 @@ Hauek dira konexioak:
 
 
 ## BOTOIAK
-F
+Botoi bakoitzak soinu desberdin bat du, eta barnean led bat du. Soinu hauek potentziometroen bidez modifikatu egiten dira. Led-en aldetik, potentziometroen bidez kolorez aldatzen dira.
 
 <p align="center">
   <img width="460" height="300" src="">
