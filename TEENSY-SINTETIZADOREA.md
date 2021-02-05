@@ -179,7 +179,7 @@ F
 </p>
 
 ## BOLUMENA
-F
+Potentziometroak hiru pin dauzka; lehenengora GND konektatzen da, bigarrenera seinalea eta hirugarrenera Power.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/bolumena%20eskema.PNG">
