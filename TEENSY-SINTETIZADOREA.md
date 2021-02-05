@@ -93,4 +93,18 @@ F
 ## Teensy Audio Library
 
 
+# ESKEMA ELEKTRIKOAK ETA PBB-AK
+F
+
+## 8 POTENTZIO
+
+##
+
+##
+
+##
+
+##
+
+
 
