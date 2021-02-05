@@ -15,3 +15,27 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
 </p>
 
+
+## TEENSY 3.2
+F
+
+
+## MUX
+
+
+
+## 9 POTENTZIOMETRO-AK
+
+
+
+## 8 POTENTZIOMETRO-AK
+
+
+
+## SLIE POTS-AK
+
+
+
+## BOTOIAK
+
+
