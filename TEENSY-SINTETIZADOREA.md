@@ -21,7 +21,7 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
 ## TEENSY 3.2
 Teensy-a proiektuko elementu garrantzitsuena da, honek gure proiektuaren funtzionamendu guztiak ahalbidetzen ditu. Honi, egin beharreko funtzioa, arduino programaren bidez barneratzen zaio eta honela gure proiektuak behar bezala funtzionatzea lortzen dugu.
 
-***
+
 Hauek dira konexioak:
    * Botoiak: Botoien seinalea pinetara konektaturik dago; 0,1,2,8,16,17,20,21
    * Led-ak: Botoien led-ak lau pin dituzte, gorria 3. pinera doa, berdea 5.pina da eta berdea 4.pinera doa.
