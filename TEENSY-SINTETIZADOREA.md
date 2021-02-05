@@ -57,7 +57,7 @@ Potentziometroak ordenean konektatuta daude, hau da, 1 potentziometroa mux-aren 
 
 
 ## 8 POTENTZIOMETRO-AK
-8 potentziometroetatik lehenengo zazpiak mux plakan geratzen diren sarreretara doaz, hau da C9-tik C15-era, eta geratzen dena Teensy plakako A13 pinera doa.
+
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/IMG_20210205_101747.jpg">
@@ -132,7 +132,7 @@ F
 </p>
 
 ## 8 POTENTZIOMETROAK
-F
+8 potentziometroetatik lehenengo zazpiak mux plakan geratzen diren sarreretara doaz, hau da C9-tik C15-era, eta geratzen dena Teensy plakako A13 pinera doa.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/8%20pot%20eskema.PNG">
