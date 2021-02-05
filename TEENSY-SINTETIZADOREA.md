@@ -14,5 +14,5 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
 </p>
-
+# Muntai prozesua
 
