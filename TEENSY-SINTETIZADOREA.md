@@ -113,6 +113,7 @@ F
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/9%20pot%20pcb.PNG">
 </p>
+
 ## 8 POTENTZIOMETROAK
 F
 
