@@ -5,6 +5,7 @@ Esan bezala, gure helburua instrumentu honen bidez musika egitea da,lehenego bot
 
 
 # ESKAERA
+Gure proiektuan hainbat gauza eskatzen zizkiguten. Lehenik behin, botoi bat zapaltzean soinu bat bidaltzea lortu behar genuen, ondoren potentziometroen bidez soinu hori modifikatzea lortu behar genuen, bakoitzak bere funtzioa eginez. Azkenik, aipatutakoa lortzean, eginiko karkasan ongi ensanblatu behar genuen, honek mugimendurik jasaten balu dena ez mugitzeko.
 
 
 # PROIEKTUAREN ZATIAK
