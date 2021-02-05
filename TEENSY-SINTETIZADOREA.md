@@ -172,7 +172,7 @@ Slide pots-ak teensy plakaren 29, 30,31 eta A12-ra konektaturik doaz.
 </p>
 
 ## BOTOIAK
-Botoietara teensy-tik koloreen seinaleak iristen dira,gorria berdea eta urdina, baina aurretik 68ohm-ko erresistentziatik pasatzen da. Switch-aren pina 5V-ra doa..........
+Botoietara teensy-tik koloreen seinaleak iristen dira,gorria berdea eta urdina, baina aurretik 68ohm-ko erresistentziatik pasatzen da. Switch-aren pina 5V-ra doa.            .........
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/botoiak%20eskema.PNG">
