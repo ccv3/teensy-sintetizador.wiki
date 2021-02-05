@@ -157,7 +157,7 @@ F
 </p>
 
 ## SLIDE POTS-AK
-F
+Slide pots-ak teensy plakaren 29, 30,31 eta A12-ra konektaturik doaz.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/slide%20pots%20eskema.PNG">
