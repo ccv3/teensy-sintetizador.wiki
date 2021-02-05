@@ -128,10 +128,10 @@ Switch-aren bidez slide potentziometroak aktibatzen dira eta led bat pizten da.
 
 
 # ESKEMA ELEKTRIKOAK ETA PBB-AK
-F
+Eskema elektrikoa arduinoaren programatik atera dugu. Bertan elementu bakoitza zein pinera doazen aurkituz. Hau egiten genuen bitartean proteusean konektoreak erabiliz, konexio guztiak jartzen lortu genuen eskema elektriko honetako zati guztiak batzea.
 
 ## ESKEMA OSOA
-F
+Beheko irudia eskema guztia da, hain bat zatitan banatzen da, eta muntaia ere zatika egin dugu.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
