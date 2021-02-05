@@ -19,7 +19,7 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
 
 
 ## TEENSY 3.2
-F
+Teensy-a proiektuko elementu garrantzitsuena da, honek gure proiektuaren funtzionamendu guztiak ahalbidetzen ditu. Honi, egin beharreko funtzioa, arduino programaren bidez barneratzen zaio eta honela gure proiektuak behar bezala funtzionatzea lortzen dugu.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/TEENSY.png">
