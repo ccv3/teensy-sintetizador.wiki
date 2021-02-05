@@ -80,7 +80,10 @@ Hauek dira konexioak:
 
 
 ## SLIE POTS-AK
-F
+* Lehenengo slide potentziometroak.....
+* Bigarren slide potentziometroak.....
+* Hirugarren slide potentziometroak.....
+* Laugarren slide potentziometroak......
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
@@ -104,7 +107,7 @@ Honen bidez soinuare bolumena igo edo jaisten dugu.
 
 
 ## SWITCH-A
-F
+Switch-aren bidez slide potentziometroak aktibatzen dira eta led bat pizten da.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
