@@ -37,7 +37,7 @@ Hauek dira konexioak:
 
 ## MUX-A
 MUX plakaren bidez potentziometro kantitatea handitzen dugu, honek 16 sarrera ditu eta 5 irteera, hortaz teensy-aren pin gutxiago okupatzen ditugu.
-***
+
 
 Hauek dira konexioak:
 Potentziometroak ordenean konektatuta daude, hau da, 1 potentziometroa mux-aren C0 pin-era doa, 2 potentziometroa mux-aren C1 pinera doa, eta horrela beste guztiak ere. Azkenik, azken potentziometroa(17) teensy-aren A13 pin-era konektaturik doa. Irteerak Mux-a Vcc eta GND pin-etan elikatu behar dugu. Mux-aren irteerak teensy-aren beheko zatira konektaturik daude. S0-a 27 pin-era doa, S1-a 26 pin-era, S2-a 25 pin-era, S3-a 24 pin-era eta SIG irteera 28 pin-era.
