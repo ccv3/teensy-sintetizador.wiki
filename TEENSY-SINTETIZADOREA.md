@@ -104,13 +104,57 @@ F
 </p>
 
 ## 9 POTENTZIOMETROAK
+F
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/9%20pot%20eskema.PNG">
+</p>
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/9%20pot%20pcb.PNG">
+</p>
 ## 8 POTENTZIOMETROAK
+F
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/8%20pot%20eskema.PNG">
+</p>
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/8%20pot%20pbc.png">
+</p>
 
 ## SLIDE POTS-AK
+F
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/slide%20pots%20eskema.PNG">
+</p>
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/slide%20pots%20pcb.PNG">
+</p>
+
+## BOTOIAK
+F
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/botoiak%20eskema.PNG">
+</p>
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/botoiak%20pcb.PNG">
+</p>
 
 ## BOLUMENA
+F
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/bolumena%20eskema.PNG">
+</p>
 
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/bolumena%20pcb.PNG">
+</p>
 
 
