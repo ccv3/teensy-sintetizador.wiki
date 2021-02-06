@@ -15,7 +15,7 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
 <p align="center">ESKEMA OROKORRA
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/TEENSY.png">
+  <img width="460" height="300" src="">
 </p>
 
 
@@ -95,7 +95,7 @@ Hauek dira konexioak:
 Botoi bakoitzak soinu desberdin bat du, eta barnean led bat du. Soinu hauek potentziometroen bidez modifikatu egiten dira. Led-ak, berriz, potentziometroen bidez kolorez aldatzen dira.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/PCB%20BOTOIAK.png">
+  <img width="460" height="300" src="">
 </p>
 
 
@@ -111,7 +111,7 @@ Honen bidez soinuare bolumena igo edo jaisten dugu.
 Switch-aren bidez slide potentziometroak aktibatzen dira eta led bat pizten da.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+  <img width="460" height="300" src="">
 </p>
 
 
@@ -135,7 +135,7 @@ Eskema elektrikoa arduinoaren programatik atera dugu. Bertan elementu bakoitza z
 Beheko irudia eskema guztia da, hain bat zatitan banatzen da, eta muntaia ere zatika egin dugu.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/eskema%20osoa.PNG">
 </p>
 
 ## 9 POTENTZIOMETROAK
@@ -143,55 +143,55 @@ Beheko irudia eskema guztia da, hain bat zatitan banatzen da, eta muntaia ere za
 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/9%20pot%20eskema.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/9%20pot%20eskema.PNG">
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/9%20pot%20pcb.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/9%20pot%20pcb.PNG">
 </p>
 
 ## 8 POTENTZIOMETROAK
 8 potentziometroetatik lehenengo zazpiak mux plakan geratzen diren sarreretara doaz, hau da C9-tik C15-era, eta geratzen dena Teensy plakako A13 pinera doa.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/8%20pot%20eskema.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/8%20pot%20eskema.PNG">
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/8%20pot%20pbc.png">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/8%20pot%20pbc.png">
 </p>
 
 ## SLIDE POTS-AK
 Slide pots-ak teensy plakaren 29, 30,31 eta A12-ra konektaturik doaz.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/slide%20pots%20eskema.PNG">
+  <img width="460" height="300" src="">
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/slide%20pots%20pcb.PNG">
+  <img width="460" height="300" src="">
 </p>
 
 ## BOTOIAK
 Botoietara teensy-tik koloreen seinaleak iristen dira,gorria berdea eta urdina, baina aurretik 68ohm-ko erresistentziatik pasatzen da. Switch-aren pina 5V-ra doa.            .........
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/botoiak%20eskema.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/botoiak%20eskema.PNG">
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/botoiak%20pcb.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/botoiak%20pcb.PNG">
 </p>
 
 ## BOLUMENA
 Potentziometroak hiru pin dauzka; lehenengora GND konektatzen da, bigarrenera seinalea eta hirugarrenera Power.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/bolumena%20eskema.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/bolumena%20eskema.PNG">
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/bolumena%20pcb.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/bolumena%20pcb.PNG">
 </p>
 
 ## MUNTAKETA
