@@ -15,7 +15,7 @@ Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
 <p align="center">ESKEMA OROKORRA
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/TEENSY.png">
 </p>
 
 
@@ -32,7 +32,7 @@ Hauek dira konexioak:
 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/TEENSY.png">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/TEENSY.png">
 </p>
 
 
@@ -47,7 +47,7 @@ Hauek dira konexioak:
 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/MUX.png">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/MUX.png">
 </p>
 
 
@@ -58,8 +58,9 @@ Hauek dira konexioak:
 * 6 potentziometroak.......
 * 7 potentziometroak uhinaren frekuentzia aldatzen du.
 * 9 potentziometroak.......
+
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/IMG_20210205_101805.jpg">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/9%20pot.jpg">
 </p>
 
 
@@ -75,7 +76,7 @@ Hauek dira konexioak:
 * 17potentziometroak........
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/IMG_20210205_101747.jpg">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/8%20pot.jpg">
 </p>
 
 
@@ -86,7 +87,7 @@ Hauek dira konexioak:
 * Laugarren slide potentziometroak......
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/eskema%20osoa.PNG">
+  <img width="460" height="300" src="">
 </p>
 
 
@@ -94,7 +95,7 @@ Hauek dira konexioak:
 Botoi bakoitzak soinu desberdin bat du, eta barnean led bat du. Soinu hauek potentziometroen bidez modifikatu egiten dira. Led-ak, berriz, potentziometroen bidez kolorez aldatzen dira.
 
 <p align="center">
-  <img width="460" height="300" src="">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/PCB%20BOTOIAK.png">
 </p>
 
 
@@ -102,7 +103,7 @@ Botoi bakoitzak soinu desberdin bat du, eta barnean led bat du. Soinu hauek pote
 Honen bidez soinuare bolumena igo edo jaisten dugu.
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/proteusak/IMG_20210205_101901.jpg">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/bolumena.jpg">
 </p>
 
 
