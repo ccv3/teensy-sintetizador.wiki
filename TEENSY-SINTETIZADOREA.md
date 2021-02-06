@@ -200,7 +200,7 @@ Gure Teensy Sintetizadorearen karkaxa egiteko erabili dugun materiala 8mm-ko met
 <p align="center"> Karkaxaren Oina
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/karkaxa/oina.PNG">
 </p>
 
 Pieza honen dimentsioak 26,1cm x 19,2cm x 0,8cm-koa da. Horren gainean, laukizuzen bat sortzen, alboko paretak ipini genitun. Alboko paretak egiteko 3 pieza diseinatu genitun.
@@ -208,23 +208,28 @@ Pieza honen dimentsioak 26,1cm x 19,2cm x 0,8cm-koa da. Horren gainean, laukizuz
 <p align="center">Pieza Frontala
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/karkaxa/frontal.PNG">
 </p>
 
 Pieza honen dimentsioak 26,1cm x 3cm x 0,8cm-koak dira
 
-<p align="center">Alboko Pieza
+<p align="center"> Ezkerreko Alboko Pieza
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/karkaxa/alboak.PNG">
 </p>
 
+<p align="center"> Eskibiko Alboko Pieza
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/karkaxa/alboak%202.PNG">
+</p>
 Pieza honen dimentsioak 17,6cm x 3cm x 6,3 x 0,8cm-koak dira
 
 <p align="center">Atzeko Pieza
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/karkaxa/atzeko%20partea.PNG">
 </p>
 
 Pieza honen dimentsioak 26,1cm x 6,3cm x 0,8cm-koak dira
