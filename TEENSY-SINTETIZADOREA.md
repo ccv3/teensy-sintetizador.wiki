@@ -230,3 +230,25 @@ Pieza honen dimentsioak 17,6cm x 3cm x 6,3 x 0,8cm-koak dira
 Pieza honen dimentsioak 26,1cm x 6,3cm x 0,8cm-koak dira
 
 
+
+#ONDORIOAK
+
+
+
+# ERREFERENTZIAK
+
+Videoa: https://www.youtube.com/watch?v=KbcNqarBTsI 
+Arduinoa: https://github.com/otem/teensypolysynth/blob/master/teensypolysynth.ino 
+Teensy 3.2: https://www.sparkfun.com/products/13736 
+Teensy Audio: https://www.sparkfun.com/products/15421 
+Mux: https://www.sparkfun.com/products/9056 
+Amplifier: https://www.sparkfun.com/products/11044 
+Slide Pots: https://www.sparkfun.com/products/11621
+Pots: https://www.sparkfun.com/products/9940
+Encoder: https://www.sparkfun.com/products/9117
+Botoiak: https://www.sparkfun.com/products/7836 
+Botoien pcb-a: https://www.sparkfun.com/products/9277 
+Tapa:
+Plaka Nagusia:
+
+
