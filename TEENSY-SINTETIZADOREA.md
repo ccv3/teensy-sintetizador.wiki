@@ -195,7 +195,7 @@ Potentziometroak hiru pin dauzka; lehenengora GND konektatzen da, bigarrenera se
 
 ## MUNTAKETA
 
-Gure Teensy Sintetizadorearen karkaxa egiteko erabili dugun materiala 8mm-ko metakrilatoa izan da. Metakrilatoa erabili dugu gehien bat gardena delako, horrela barruko plakak eta konexioak ikusi dezakegu.
+Gure Teensy Sintetizadorearen karkaxa egiteko erabili dugun materiala 8mm-ko metakrilatoa izan da. Metakrilatoa erabili dugu gehien bat gardena delako, horrela barruko plakak eta konexioak ikusi dezakegu. Oinaren gainean diseinatutako 4 pieza laukizuzen bat sortuz jarri genitun eta isteko egurrezko tapa.
 
 <p align="center"> Karkaxaren Oina
 
@@ -203,7 +203,7 @@ Gure Teensy Sintetizadorearen karkaxa egiteko erabili dugun materiala 8mm-ko met
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/karkaxa/oina.PNG">
 </p>
 
-Pieza honen dimentsioak 26,1cm x 19,2cm x 0,8cm-koa da. Horren gainean, laukizuzen bat sortzen, alboko paretak ipini genitun. Alboko paretak egiteko 3 pieza diseinatu genitun.
+Pieza honen dimentsioak 26,1cm x 19,2cm x 0,8cm-koa da.
 
 <p align="center">Pieza Frontala
 
@@ -233,6 +233,12 @@ Pieza honen dimentsioak 17,6cm x 3cm x 6,3 x 0,8cm-koak dira
 </p>
 
 Pieza honen dimentsioak 26,1cm x 6,3cm x 0,8cm-koak dira
+
+<p align="center">Egurrezko Tapa
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/karkaxa/atzeko%20partea.PNG">
+</p>
 
 
 
