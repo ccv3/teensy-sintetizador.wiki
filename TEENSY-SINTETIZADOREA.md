@@ -127,7 +127,7 @@ Switch-aren bidez slide potentziometroak aktibatzen dira eta led bat pizten da.
 ## Teensy Audio Library
 
 
-# ESKEMA ELEKTRIKOAK ETA PBB-AK
+# ESKEMA ELEKTRIKOAK ETA PCB-AK
 Eskema elektrikoa arduinoaren programatik atera dugu. Bertan elementu bakoitza zein pinera doazen aurkituz. Hau egiten genuen bitartean proteusean konektoreak erabiliz, konexio guztiak jartzen lortu genuen eskema elektriko honetako zati guztiak batzea.
 
 ## ESKEMA OSOA
@@ -219,7 +219,7 @@ Pieza honen dimentsioak 26,1cm x 3cm x 0,8cm-koak dira
   <img width="460" height="300" src="https://github.com/ElektronikaDonBosco/Kuadro-dinamikoa/blob/master/Irudiak/Captura.PNG%202.PNG">
 </p>
 
-Pieza honen dimentsioak 17,6cm x 3cm x 6,3 0,8cm-koak dira
+Pieza honen dimentsioak 17,6cm x 3cm x 6,3 x 0,8cm-koak dira
 
 <p align="center">Atzeko Pieza
 
