@@ -243,6 +243,9 @@ Pieza honen dimentsioak 26,1cm x 6,3cm x 0,8cm-koak dira
 
 
 
+# IZANDAKO ARAZOAK
+
+
 # ONDORIOAK
 
 
