@@ -95,7 +95,7 @@ Hauek dira konexioak:
 Botoi bakoitzak soinu desberdin bat du, eta barnean led bat du. Soinu hauek potentziometroen bidez modifikatu egiten dira. Led-ak, berriz, potentziometroen bidez kolorez aldatzen dira.
 
 <p align="center">
-  <img width="460" height="300" src="">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/BOTOIAK.png">
 </p>
 
 
