@@ -111,7 +111,7 @@ Honen bidez soinuare bolumena igo edo jaisten dugu.
 Switch-aren bidez sintetizadorea funtzionarazten du, honen bidez plaka guztiak elikatzen dira.
 
 <p align="center">
-  <img width="460" height="300" src="">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/SWITCH.jpg">
 </p>
 
 
