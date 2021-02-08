@@ -108,7 +108,7 @@ Honen bidez soinuare bolumena igo edo jaisten dugu.
 
 
 ## SWITCH-A
-Switch-aren bidez slide potentziometroak aktibatzen dira eta led bat pizten da.
+Switch-aren bidez sintetizadorea funtzionarazten du, honen bidez plaka guztiak elikatzen dira.
 
 <p align="center">
   <img width="460" height="300" src="">
