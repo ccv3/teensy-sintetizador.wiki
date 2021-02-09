@@ -52,12 +52,12 @@ Hauek dira konexioak:
 
 
 ## 9 POTENTZIOMETRO-AK
-* 1 eta 4 potentziometroak soinuaren zortzikoa aldatzen du, tonua grabeagoa edo agudoagoa jarriz.
-* 2, 5 eta 8 potentziometroak uhinaren forma aldatzen du, soinuan aldaketa hori asko igorriz.
-* 3 potentziometroak.......
-* 6 potentziometroak.......
+* 1 eta 4 potentziometroak, soinuaren zortzikoa aldatzen du, tonua grabeagoa edo agudoagoa jarriz.
+* 2, 5 eta 8 potentziometroak, uhinaren forma aldatzen du, soinuan aldaketa hori asko igorriz.
+* 3 potentziometroak, bi soinuak elkartzen ditu.
+* 6 potentziometroak, tonoa aldatzen du.
 * 7 potentziometroak uhinaren frekuentzia aldatzen du.
-* 9 potentziometroak.......
+* 9 potentziometroak, zarataren maila igo edo jeisten du.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/9%20pot.jpg">
@@ -66,14 +66,14 @@ Hauek dira konexioak:
 
 ## 8 POTENTZIOMETRO-AK
 8 potentziometroak ere ordenean doaz, 10-tik 17-ra arte.
-* 10 potentziometroak frekuentzia aldatzen du.
-* 11 potentziometroak erresonantzia aldatzen du.
-* 12 potentziometroak.....
-* 13 potentziometroak.......
-* 14 potentziometroak denbora aldatzen du.
-* 15 potentziometroak.......
+* 10 potentziometroak, frekuentzia aldatzen du.
+* 11 potentziometroak, erresonantzia aldatzen du.
+* 12 potentziometroak, low frecuency oscilator, frekuentzia baxuetan oszilatzen du.
+* 13 potentziometroak, filtroa ezeztatzen du.
+* 14 potentziometroak, denbora aldatzen du.
+* 15 potentziometroak, soinua errepikatzen du.
 * 16 potentziometroak modulazioa aldatzen du.
-* 17potentziometroak........
+* 17potentziometroak, seinalearen tonalidadea aldatzen du, adibidez giltza klabea, fa klabea... baita ere ledaren argia.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/8%20pot.jpg">
@@ -81,10 +81,10 @@ Hauek dira konexioak:
 
 
 ## SLIE POTS-AK
-* Lehenengo slide potentziometroak.....
-* Bigarren slide potentziometroak.....
-* Hirugarren slide potentziometroak.....
-* Laugarren slide potentziometroak......
+* Lehenengo slide potentziometroak, filtroaren atakea. Botoia sakatzen den momentutik, zenbat denbora igarotzen dduen bere funtzioa egin arte. 
+* Bigarren slide potentziometroak,
+* Hirugarren slide potentziometroak, 
+* Laugarren slide potentziometroak, 
 
 <p align="center">
   <img width="460" height="300" src="">
