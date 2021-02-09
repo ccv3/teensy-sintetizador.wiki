@@ -51,6 +51,12 @@ Hauek dira konexioak:
 </p>
 
 
+# ANPLIFIKAGAILUA
+
+<p align="center">
+  <img width="460" height="300" src="">
+</p>
+
 ## 9 POTENTZIOMETRO-AK
 * 1 eta 4 potentziometroak, soinuaren zortzikoa aldatzen du, tonua grabeagoa edo agudoagoa jarriz.
 * 2, 5 eta 8 potentziometroak, uhinaren forma aldatzen du, soinuan aldaketa hori asko igorriz.
