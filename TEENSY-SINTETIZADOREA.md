@@ -122,13 +122,18 @@ Switch-aren bidez sintetizadorea funtzionarazten du, honen bidez plaka guztiak e
 
 
 # FUNTZIONAMENDUA
-SANVKJAG
-GV
-DDS
-SD
-DS
-VD
-F
+Hasiera batean  bi switch ditugu pizteko, lehenengoa elikadura pizten du eta bigarrena slide pots pizten dute, bigarren honek pizterakoan led bat pizten du. Dena elikatua dagoela sintetizadorea erabili dezakegu, 8 botoi dauzkagu, botoi bakoitza nota bat izango da. Lehenengo,laugarren eta zortzigarren potentziometroak huinaren forma aldatzen du eta azkenekoa bi uhin forma  berri dauka. Azkeneko potentziometroa, hau da, A13 pineko potentziometroa Klabea aldatzen du, hau da, hasieran sol ikurran badago, fa giltzadura aldatu dezakegu.Honek ere botoietako led-ak eragiten du, hau da, kolorea aldatzen dio.
+
+<p align="center">
+  <img width="460" height="300" src="">
+</p>
+
+Hau jakinda botoi bat sakatzerakoan eta potentziometro bat eraginez soinu bat edo beste bat edukukio dugu. Lehenengo eta laugarren potentziometroak  soinuaren zortziko-a aldatzen du botoien nota aldatzeko. Zazpigarren potentzionmetroa soinuaren frekuentzia aldatzen du eta leden dizdira ere bai, bederatzigarren potentziometroa soinuaren zarata kontrolatzen du. Hieugarren potentziometroa eta seigarrena ahotzen bazkla bat egiten du, baino seigarrrena nota aldatzen du. 
+
+Hamargarren potentziometroa frekuentziaren mozketa egiten du, hau da lfo ren mozketa. Hamaikagarrena soinuaren luzapena egiten du baino piskanaka soinua itzaltzen du, hamabi garrena LFO-ren modulatzen du.  Hamairugarrena Filtroren modulazioa anulatzen du.
+Hamalaugarrena eta hamabost-garrena delay-ak dira lehenengoa denbora delay-a eta bigarrena botoia soltatu ondoren zenbat tardatzen duen soinua itzaltzen.  Bukatzeko hamaseigarrena Bi ahotsen huin zabalera modifikatzen du.
+
+Bukatzeko lau slide pots dauzkagu, 
 
 
 # SOFTWAREA
