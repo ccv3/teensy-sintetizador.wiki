@@ -123,10 +123,10 @@ Switch-aren bidez sintetizadorea funtzionarazten du, honen bidez plaka guztiak e
 
 
 ## Teensy 3.2-aren Arduino Programa
-
+https://github.com/otem/teensypolysynth/blob/master/teensypolysynth.ino 
 
 ## Teensy Audio Library
-
+Soinua sintetizatzea, erreproduzitzea eta analisia erraztea da software honen helburu nagusia. Liburutegiak hainbat audio “objektu” eskeintzen ditu, Arduinoko sketch-a abian dagoen bitartean prozesa daitezkeenak. Objektu hauek Arduinoko funtzio simple bidez kontrola daitezke.
 
 # ESKEMA ELEKTRIKOAK ETA PCB-AK
 Eskema elektrikoa arduinoaren programatik atera dugu. Bertan elementu bakoitza zein pinera doazen aurkituz. Hau egiten genuen bitartean proteusean konektoreak erabiliz, konexio guztiak jartzen lortu genuen eskema elektriko honetako zati guztiak batzea.
