@@ -122,7 +122,13 @@ Switch-aren bidez sintetizadorea funtzionarazten du, honen bidez plaka guztiak e
 
 
 # FUNTZIONAMENDUA
-
+SANVKJAG
+GV
+DDS
+SD
+DS
+VD
+F
 
 
 # SOFTWAREA
