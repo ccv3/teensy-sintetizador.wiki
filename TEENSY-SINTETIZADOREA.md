@@ -279,7 +279,7 @@ Aduanak
 ### Pots: https://www.sparkfun.com/products/9940
 ### Botoiak: https://www.sparkfun.com/products/7836 
 ### Botoien pcb-a: https://www.sparkfun.com/products/9277 
-### Tapa:
-### Plaka Nagusia:
+### Tapa: https://www.creartech.es
+### Plaka Nagusia: https://jlcpcb.com/?gclid=Cj0KCQiAgomBBhDXARIsAFNyUqMPtR-f4aap9tirk0cRnlvDwhQV3SU6A6w2RBII1Fm2M9hL7Nwg-k8aAnYYEALw_wcB
 
 
