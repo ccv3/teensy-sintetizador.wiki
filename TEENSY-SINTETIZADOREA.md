@@ -92,7 +92,7 @@ Hauek dira konexioak:
 * Laugarren slide potentziometroak, 
 
 <p align="center">
-  <img width="460" height="300" src="">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/SLIDE%20POTS.png">
 </p>
 
 
