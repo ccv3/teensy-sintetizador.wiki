@@ -182,11 +182,11 @@ Beheko irudia eskema guztia da, hain bat zatitan banatzen da, eta muntaia ere za
 Slide pots-ak teensy plakaren 29, 30,31 eta A12-ra konektaturik doaz.
 
 <p align="center">
-  <img width="460" height="300" src="">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/slideeee%20pooots%20eskema.PNG">
 </p>
 
 <p align="center">
-  <img width="460" height="300" src="">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/slideeee%20pooots%20pcb.PNG">
 </p>
 
 ## BOTOIAK
