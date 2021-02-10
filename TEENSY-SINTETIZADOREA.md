@@ -177,7 +177,7 @@ Eskema elektronikoari esker, kable bakoitza nora konektatua dijoan agertzen dene
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/5.PNG">
 </p>
 
-<p align="center">Amplifikagailuda
+<p align="center">Anplifikagailuda
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/6.PNG">
@@ -329,7 +329,7 @@ Aduanak
 ### Teensy 3.2: https://www.sparkfun.com/products/13736 
 ### Teensy Audio: https://www.sparkfun.com/products/15421 
 ### Mux: https://www.sparkfun.com/products/9056 
-### Amplifier: https://www.sparkfun.com/products/11044 
+### Anplifier: https://www.sparkfun.com/products/11044 
 ### Slide Pots: https://www.sparkfun.com/products/11621
 ### Pots: https://www.sparkfun.com/products/9940
 ### Botoiak: https://www.sparkfun.com/products/7836 
