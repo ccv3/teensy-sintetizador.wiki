@@ -11,7 +11,7 @@ Azkenik, aipatutakoa lortzean, eginiko karkasan ongi ensanblatu behar genuen, ho
 
 
 # PROIEKTUAREN ZATIAK
-Ondorengo argazkian, gure proiektuko eskemako blokeak ikus ditzazkegu.
+Ondorengo argazkian, gure proiektuko zati guztiak denak batera ikus ditzazkegu.
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/teensy.jpg">
@@ -86,10 +86,10 @@ Hauek dira konexioak:
 
 
 ## SLIE POTS-AK
-* Lehenengo slide potentziometroak, filtroaren atakea. Botoia sakatzen den momentutik, zenbat denbora igarotzen dduen bere funtzioa egin arte. 
-* Bigarren slide potentziometroak,
-* Hirugarren slide potentziometroak, 
-* Laugarren slide potentziometroak, 
+* Lehenengo slide potentziometroak, attack: filtro eta anplifikagailuak soinua sortu eta zenbat denborara egingo duen eragina aldatzen du
+* Bigarren slide potentziometroak, decay: soinua itzaltzean egiten duen kurba definitzen du
+* Hirugarren slide potentziometroak, sustain: soinuak zenbat iraungo duen definitzen du
+* Laugarren slide potentziometroak, release: filtroa eta anplifikagailuaren efektua noiz etengo den definitzen du
 
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/parteak/SLIDE%20POTS.png">
@@ -132,7 +132,7 @@ Hau jakinda botoi bat sakatzerakoan eta potentziometro bat eraginez soinu bat ed
 Hamargarren potentziometroa frekuentziaren mozketa egiten du, hau da lfo ren mozketa. Hamaikagarrena soinuaren luzapena egiten du baino piskanaka soinua itzaltzen du, hamabi garrena LFO-ren modulatzen du.  Hamairugarrena Filtroren modulazioa anulatzen du.
 Hamalaugarrena eta hamabost-garrena delay-ak dira lehenengoa denbora delay-a eta bigarrena botoia soltatu ondoren zenbat tardatzen duen soinua itzaltzen.  Bukatzeko hamaseigarrena Bi ahotsen huin zabalera modifikatzen du.
 
-Bukatzeko lau slide pots dauzkagu, 
+Bukatzeko lau slide pots dauzkagu. Slide Pots-ak beste eratako potentziometroak dira. Lehenengo Slide Pots-ak, attack: filtro eta anplifikagailuak soinua sortu eta zenbat denborara egingo duen eragina aldatzen du. Bigarren Slide pots-ak, decay: soinua itzaltzean egiten duen kurba definitzen du. Hirugarren Slide pots-ak, sustain: soinuak zenbat iraungo duen definitzen du. Laugarren Slide pots-ak, release: filtroa eta anplifikagailuaren efektua noiz etengo den definitzen du.
 
 
 # SOFTWAREA
@@ -144,8 +144,47 @@ https://github.com/otem/teensypolysynth/blob/master/teensypolysynth.ino
 ## Teensy Audio Library
 Soinua sintetizatzea, erreproduzitzea eta analisia erraztea da software honen helburu nagusia. Liburutegiak hainbat audio “objektu” eskeintzen ditu, Arduinoko sketch-a abian dagoen bitartean prozesa daitezkeenak. Objektu hauek Arduinoko funtzio simple bidez kontrola daitezke.
 
-# ESKEMA ELEKTRIKOAK ETA PCB-AK
-Eskema elektrikoa arduinoaren programatik atera dugu. Bertan elementu bakoitza zein pinera doazen aurkituz. Hau egiten genuen bitartean proteusean konektoreak erabiliz, konexio guztiak jartzen lortu genuen eskema elektriko honetako zati guztiak batzea.
+# ESKEMA ELEKTRIKOA
+Eskema elektronikoari esker, kable bakoitza nora konektatua dijoan agertzen denez, muntatzerako orduan erreztasun handiagoa baitdago.
+
+<p align="center">Power eta Audio
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/1.PNG">
+</p>
+
+<p align="center">9 eta 8 Potentziometroak eta Mux
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/2.PNG">
+</p>
+
+<p align="center">Teensy 3.2 eta Teensy Audio Shield
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/3.PNG">
+</p>
+
+<p align="center">1. Botonera
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/4.PNG">
+</p>
+
+<p align="center">2. Botonera
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/5.PNG">
+</p>
+
+<p align="center">Amplifikagailuda
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/Eskema%20elektrikoak/6.PNG">
+</p>
+
+# ESKEMA ELEKTRONIKOAK ETA PCB-AK
+Eskema elektronikoa arduinoaren programatik atera dugu. Bertan elementu bakoitza zein pinera doazen aurkituz. Hau egiten genuen bitartean proteusean konektoreak erabiliz, konexio guztiak jartzen lortu genuen eskema elektroniko honetako zati guztiak batzea.
 
 ## ESKEMA OSOA
 Beheko irudia eskema guztia da, hain bat zatitan banatzen da, eta muntaia ere zatika egin dugu.
@@ -153,6 +192,18 @@ Beheko irudia eskema guztia da, hain bat zatitan banatzen da, eta muntaia ere za
 <p align="center">
   <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/eskema%20osoa.PNG">
 </p>
+
+## PLAKA NAGUSIA
+Plaka hau, plaka garrantzitsueana da. Hemen Teensy 3.2-a, Teensy Audio Shield, Mux-a, Anplifikagailuak, 9 Potentziometroen konektorea, 8 Potentziometroen konektorea, Slide Pots-en konektorea eta Botoien konektoreak konektatzen dira.
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/eskema%20plaka%20nagusia.PNG">
+</p>
+
+<p align="center">
+  <img width="460" height="300" src="https://github.com/ccv3/teensy-sintetizador/blob/circleci-project-setup/argazkiak/eskemak%20eta%20pcb/plaka%20nagusia%20pcb.PNG">
+</p>
+
 
 ## 9 POTENTZIOMETROAK
 9 potentziometroak mux-aren lehenengo bederatzi pinetara doaz ordenean, C0-tik C8-ra. Gure kasuankonektore bidez egin ditugu konexioak.
@@ -285,5 +336,3 @@ Aduanak
 ### Botoien pcb-a: https://www.sparkfun.com/products/9277 
 ### Tapa: https://www.creartech.es
 ### Plaka Nagusia: https://jlcpcb.com/?gclid=Cj0KCQiAgomBBhDXARIsAFNyUqMPtR-f4aap9tirk0cRnlvDwhQV3SU6A6w2RBII1Fm2M9hL7Nwg-k8aAnYYEALw_wcB
-
-
